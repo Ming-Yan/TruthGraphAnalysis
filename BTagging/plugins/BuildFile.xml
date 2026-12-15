@@ -1,0 +1,30 @@
+<use name="CommonTools/UtilAlgos"/>
+<use name="DataFormats/Candidate"/>
+<use name="DataFormats/Common"/>
+<use name="DataFormats/HepMCCandidate"/>
+<use name="DataFormats/JetMatching"/>
+<use name="DataFormats/JetReco"/>
+<use name="DataFormats/Math"/>
+<use name="DataFormats/ParticleFlowCandidate"/>
+<use name="DataFormats/RecoCandidate"/>
+<use name="DataFormats/TrackReco"/>
+<use name="DataFormats/VertexReco"/>
+<use name="FWCore/Framework"/>
+<use name="FWCore/MessageLogger"/>
+<use name="FWCore/ParameterSet"/>
+<use name="FWCore/ServiceRegistry"/>
+<use name="FWCore/Utilities"/>
+<use name="PhysicsTools/TruthInfo"/>
+<use name="RecoVertex/VertexTools"/>
+<use name="SimDataFormats/Associations"/>
+<use name="SimDataFormats/TruthInfo"/>
+<use name="TrackingTools/IPTools"/>
+<use name="TrackingTools/Records"/>
+<use name="TrackingTools/TransientTrack"/>
+<use name="TruthGraphAnalysis/Common"/>
+<use name="fastjet"/>
+<use name="root"/>
+
+<library file="../cpp/TrackOrigin.cc,../cpp/TruthVertices.cc,../cpp/DeepJetFlavour.cc,../cpp/DeepJetInputs.cc,../cpp/BTaggingPlugin.cc,../cpp/BTagTruthNtuplizer.cc" name="TruthGraphBTaggingExamplePlugins">
+  <flags EDM_PLUGIN="1"/>
+</library>

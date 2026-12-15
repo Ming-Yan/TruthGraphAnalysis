@@ -1,0 +1,13 @@
+btagging: 108 truth tracks with pT > 0.5 GeV
+btagging:   Pileup 0
+btagging:   Primary 59
+btagging:   FromB 2
+btagging:   FromBC 3
+btagging:   FromC 6
+btagging:   FromTau 0
+btagging:   Conversion 6
+btagging:   V0 3
+btagging:   Material 28
+btagging:   OtherDecay 1
+btagging: b hadron 521 pt 54.31 GeV, 4 tracks, FromB 1, FromBC 2, Conversion 1
+btagging: b hadron -511 pt 6.96 GeV, 2 tracks, FromB 1, FromBC 1

@@ -1,0 +1,12 @@
+<bin name="BTagging_t" file="../cpp/TrackOrigin.cc,../cpp/TruthVertices.cc,../cpp/DeepJetFlavour.cc,../cpp/DeepJetInputs.cc,BTagging_t.cc">
+  <use name="DataFormats/HepMCCandidate"/>
+  <use name="DataFormats/Math"/>
+  <use name="DataFormats/TrackReco"/>
+  <use name="DataFormats/VertexReco"/>
+  <use name="PhysicsTools/TruthInfo"/>
+  <use name="SimDataFormats/TruthInfo"/>
+  <use name="TruthGraphAnalysis/Common"/>
+  <use name="cppunit"/>
+</bin>
+
+<test name="btagging_py_t" command="python3 ${LOCALTOP}/src/TruthGraphAnalysis/BTagging/test/btagging_test.py"/>

@@ -28,6 +28,8 @@ PRESET_OF = {
     "Tau": "full",
     # Boosted reads the hit index of the file, which belongs to the graph of the file.
     "Boosted": "full",
+    # The origin of a track reads its whole ancestry, which a focused preset cuts.
+    "BTagging": "full",
 }
 
 parser = ArgumentParser()
